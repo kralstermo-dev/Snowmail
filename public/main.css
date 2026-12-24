@@ -100,7 +100,7 @@ h1 span {
     padding: 20px;
     background: #191f28;
     border: 1px solid #2b3542;
-    border-radius: 12px;
+    border-radius: 7px;
     transition: background 150ms ease, border-color 150ms ease;
 }
 
