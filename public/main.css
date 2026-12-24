@@ -1,0 +1,156 @@
+* { 
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0;
+    background: #11151b;
+    color: #edf2f7;
+    font-family: Inter, sans-serif;
+}
+
+.site {
+  width: min(900px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.site-header{
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #2b3542;
+}
+
+.brand {
+ color: #edf2f7;
+ text-decoration: none;
+ font-size: 1.35rem;
+ font-weight: 800;
+ letter-spacing: -0.06em;
+}
+.brand span { 
+    color: #8db9e8; 
+}
+
+.header-note, .eyebrow {
+    color: #9aa8b8;
+    font-size: .7rem;
+    font-weight: bold;
+    letter-spacing: .13em;
+}
+
+.intro {
+    padding: 76px 0 58px;
+    max-width: 650px;
+}
+
+.eyebrow { 
+    margin: 0 0 18px; 
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 8vw, 5.8rem);
+  line-height: .98;
+  letter-spacing: -.075em;
+}
+
+h1 span {
+    color: #8db9e8;
+}
+
+.description {
+    max-width: 440px;
+    margin: 22px 0 0;
+    color: #9aa8b8;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.messages-section { 
+    padding-bottom: 72px; 
+}
+
+.section-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+.message-count, .status {
+    color: #9aa8b8;
+    font-size: .85rem;
+}
+
+.message-wall {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.message-card {
+    min-width: 0;
+    padding: 20px;
+    background: #191f28;
+    border: 1px solid #2b3542;
+    border-radius: 12px;
+    transition: background 150ms ease, border-color 150ms ease;
+}
+
+.message-card:hover {
+    background: #202936;
+    border-color: #3a4b60;
+}
+
+.message-text {
+    margin: 0 0 20px;
+    color: #edf2f7;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.message-date {
+    color: #9aa8b8;
+    font-size: .75rem;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    padding: 30px 20px;
+    color: #9aa8b8;
+    background: #191f28;
+    border: 1px dashed #2b3542;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 0 28px;
+    border-top: 1px solid #2b3542;
+    color: #9aa8b8;
+    font-size: .78rem;
+}
+
+@media (max-width: 620px) {
+    .intro { padding: 58px 0 42px; }
+
+    .message-wall {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer { flex-direction: column; }
+
+    .header-note { font-size: .6rem; }
+}
